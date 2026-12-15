@@ -7,18 +7,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-debc
-- **Description:** debc-compatible check of installed package files against dpkg md5sums metadata
-- **Implementation:** Rust crate — 2 source file(s), ~2036 LOC
+- **Description:** debc-compatible display of .deb/.udeb control info and contents from a .changes file
+- **Implementation:** Rust crate — 2 source file(s), ~981 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add current working and connection status (2026-12-15)
+- **Last commit:** feat: debc-compatible .changes .deb/.udeb listing tool (2026-12-15)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git
-- **Unpushed commits:** 1
-- **Registry:** NOT in COMPONENTS.toml
+- **Unpushed commits:** 0
+- **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** debc, sigmaos-debc
 - **Depends on:** —
