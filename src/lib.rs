@@ -1,9 +1,8 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! `debc`-compatible tool: display the contents of the `.deb`/`.udeb`
 //! file(s) listed in a `.changes` file (or the `.changes` file discovered
-//! from the source tree), mirroring the reference devscripts tool.
-//!
-//! Fidelity target: byte-identical observable behaviour vs `debc` from
-//! Debian `devscripts`.
+//! from the source tree).
 
 use std::collections::HashMap;
 use std::env;
