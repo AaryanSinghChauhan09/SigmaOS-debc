@@ -23,6 +23,17 @@ Reads `/etc/devscripts.conf` and `~/.devscripts` (`--no-conf` disables).
 Delegates to `dpkg-deb` and `dpkg-architecture`, including their error
 propagation and exit statuses.
 
+## Packaging
+
+`scripts/build-deb.sh` builds the binary with cargo and packs it as
+`sigmaos-debc_<ver>_<arch>.deb` via `dpkg-deb` for the SigmaOS Debian
+overlay (`SigmaOS-pkgs-deb`, suite `trixie-sigmaos`). The binary
+installs as `/usr/bin/sigmaos-debc` — deliberately **not**
+`/usr/bin/debc` — so it cannot collide with devscripts. Depends:
+`dpkg` (uses `dpkg-deb`, `dpkg-architecture`, `dpkg-query`).
+`tests/build-deb.sh` verifies the package. Flags: `--debug`,
+`--output=DIR`, `--version=VER` (default `0.1.0-1` from `Cargo.toml`).
+
 ## Verification
 
 - `cargo build && cargo test && cargo clippy --all-targets -- -D warnings && cargo fmt --check`

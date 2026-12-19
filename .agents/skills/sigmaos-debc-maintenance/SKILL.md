@@ -14,7 +14,7 @@ Use this skill whenever modifying `SigmaOS-debc` code, manifests, tests, or docu
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Missing — enforce in crate root
 - **Provides:** `debc`, `sigmaos-debc`
 - **Depends On:** None declared
-- **Test Evidence:** cargo test
+- **Test Evidence:** cargo test; `tests/build-deb.sh` green — installs as `/usr/bin/sigmaos-debc` (never `/usr/bin/debc`, devscripts collision)
 - **Next Milestone:** --multi multiarch .changes resolution edge cases
 
 ## 2. Source of Truth
