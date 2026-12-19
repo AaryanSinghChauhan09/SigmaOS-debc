@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debc-maintenance
-description: Maintain SigmaOS-debc (system): debc-compatible display of .deb/.udeb control info and contents from a .changes file
+description: "Maintain SigmaOS-debc (system): debc-compatible display of .deb/.udeb control info and contents from a .changes file"
 ---
 
 # SigmaOS-debc Maintenance & Parity Skill
