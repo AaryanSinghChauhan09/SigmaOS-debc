@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-debc
 - **Description:** debc-compatible display of .deb/.udeb control info and contents from a .changes file
-- **Implementation:** Rust crate — 2 source file(s), ~982 LOC
+- **Implementation:** Rust — 3 source file(s), ~1185 LOC + 3 shell script(s), ~209 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
