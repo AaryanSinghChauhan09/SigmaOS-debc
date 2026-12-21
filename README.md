@@ -21,6 +21,25 @@ Run debc --help for more details
 
 cargo test; tests/build-deb.sh: dpkg-deb pack + --help
 
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release -- --help
+# or install: cargo install --path .
+```
+
+```sh
+scripts/build-deb.sh        # emits ./<pkg>_<ver>_*.deb
+sudo apt install ./*.deb      # Debian-track install
+```
+
+## What's next
+
+- Declared next milestone: --multi multiarch .changes resolution edge cases
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
