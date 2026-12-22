@@ -6,7 +6,7 @@ debc-compatible display of .deb/.udeb control info and contents from a .changes 
 
 SigmaOS-debc is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `debc` `sigmaos-debc`
+**Provides:** `debc`, `sigmaos-debc`
 
 **Depends on:** (none)
 
