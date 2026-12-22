@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-debc
-- **Description:** debc-compatible display of .deb/.udeb contents from a .changes file
+- **Description:** debc-compatible display of .deb/.udeb control info and contents from a .changes file
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
