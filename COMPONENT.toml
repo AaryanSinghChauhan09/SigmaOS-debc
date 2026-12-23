@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "debc-compatible display of .deb/.udeb control info and contents from a .changes file"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
