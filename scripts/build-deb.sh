@@ -79,6 +79,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
+Recommends: dpkg-dev
 Description: SigmaOS debc-compatible .deb control/contents display
  sigmaos-debc displays control fields and file contents of Debian
  binary packages and .changes files using dpkg-deb, dpkg-architecture,
