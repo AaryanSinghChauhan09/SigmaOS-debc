@@ -1,0 +1,1 @@
+**SigmaOS-debc** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-debc) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-debc/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

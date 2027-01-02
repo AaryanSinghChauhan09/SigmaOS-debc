@@ -1,6 +1,6 @@
 ## SigmaOS-debc
 
-- [Home](Home.md) — SigmaOS-debc Wiki
+- [Home](Home.md)
 - [debc_Wiki](debc_Wiki.md) — SigmaOS-debc Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-debc — Regression Matrix
 - [SIGMAOS-DEBC_Wiki](SIGMAOS-DEBC_Wiki.md) — SigmaOS-SigmaOS-debc Component Wiki
